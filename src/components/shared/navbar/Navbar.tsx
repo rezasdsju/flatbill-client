@@ -11,6 +11,7 @@ import ProfileMenuPopOver from './ProfileMenuPopOver';
 import { SkeletonAvatar } from './SkeletonAvatar';
 import { authClient } from '@/lib/auth-client';
 import Link from 'next/link';
+import LoadingSkeleton from './LoadingSkeleton';
 
 
 
@@ -47,7 +48,11 @@ const Navbar = () => {
                 <div className='flex items-center justify-center gap-5'>
 
                     <ul className='hidden md:flex items-center justify-center gap-5'>
-                        <li>{t("home")}</li>
+                        <Link href={`/`}>{t("home")}</Link>
+                        {
+                            isPending ? <LoadingSkeleton /> :
+                                user && <Link href={`/dashboard/${user.role}`}><li>{t("dashboard")}</li></Link>
+                        }
                         <DropdownMenu />
                         <li>{t("about")}</li>
                         <li>{t("contact")}</li>
