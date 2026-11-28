@@ -544,5 +544,41 @@
             "failure": "Failed to move out tenant",
             "success": "Tenant moved out successfully"
         }
+    },
+    "allUsers": {
+        "title": "All users",
+        "description": "Manage user accounts, access roles, and account status.",
+        "totalUsers": "users",
+        "user": "User",
+        "role": "Role",
+        "emailStatus": "Email status",
+        "registered": "Registered",
+        "actions": "Actions",
+        "verified": "Verified",
+        "unverified": "Unverified",
+        "changeRole": "Change role",
+        "deleteUser": "Delete",
+        "notAvailable": "Not available",
+        "emptyTitle": "No users found",
+        "emptyDescription": "There are no user accounts to display.",
+        "roleChange": {
+            "success": "User role updated successfully",
+            "failure": "Failed to update user role",
+            "invalid": "A user and valid role are required",
+            "dialogTitle": "Confirm role change",
+            "dialogDescription": "Are you sure you want to update this user's role?",
+            "currentRole": "Current role",
+            "newRole": "New role",
+            "cancel": "Cancel",
+            "confirm": "Confirm change",
+            "confirming": "Updating..."
+        },
+        "roles": {
+            "superAdmin": "Super admin",
+            "flatOwner": "Flat owner",
+            "tenant": "Tenant",
+            "caretaker": "Caretaker",
+            "associationAdmin": "Association admin"
+        }
     }
 }
