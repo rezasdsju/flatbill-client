@@ -12,6 +12,7 @@
     },
     "nav": {
         "home": "Home",
+        "dashboard": "Dashboard",
         "about": "About",
         "contact": "Contact",
         "login": "Log In",
