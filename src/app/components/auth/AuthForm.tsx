@@ -77,7 +77,7 @@ const AuthForm = ({ mode }: Props) => {
                 ...(imageUrl ? { image: imageUrl } : {})
             })
             if (error) {
-                  console.log(error)
+                //   console.log(error)
                 toast.error(t("accountCreationFailed"), {
                     description: error.message || t("accountCreationFailedDescription"),
                 })
@@ -99,7 +99,7 @@ const AuthForm = ({ mode }: Props) => {
                 password: userData.password as string
             })
             if (error) {
-                console.log(error)
+                // console.log(error)
                 toast.error(t("signInFailed"), {
                     description: error.message || t("signInFailedDescription"),
                 })
