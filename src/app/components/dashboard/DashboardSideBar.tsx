@@ -8,6 +8,7 @@ import {
     SidebarMenu,
     SidebarMenuButton,
     SidebarMenuItem,
+    useSidebar,
 } from "@/components/ui/sidebar"
 import Link from "next/link"
 
@@ -93,6 +94,7 @@ const sideBarItems = {
 }
 export default function DashboardSideBar() {
     const t = useTranslations("dashboardSidebar")
+    const { setOpenMobile } = useSidebar()
     const { data: session, isPending } = authClient.useSession()
     const user = session?.user
     const role = session?.user?.role || 'tenant'
@@ -104,7 +106,7 @@ export default function DashboardSideBar() {
                 <SidebarMenu>
                     {sideBarItems[role].map((item) => (
                         <SidebarMenuItem key={item.name}>
-                            <SidebarMenuButton render={<Link href={item.url} />}>
+                            <SidebarMenuButton render={<Link onClick={() => setOpenMobile(false)} href={item.url} />}>
                                 <item.icon />
                                 <span>{t(item.name)}</span>
                             </SidebarMenuButton>
